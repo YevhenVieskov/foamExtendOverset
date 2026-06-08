@@ -1,0 +1,27 @@
+#!/bin/sh
+# Allwmake - Shell script to compile the ported foam-extend overset library
+
+cd ${0%/*} || exit 1    # Run from this directory
+
+echo "=========================================="
+echo "Compiling foam-extend Overset Adapter"
+echo "for OpenFOAM 2506"
+echo "=========================================="
+
+# Clean previous builds
+wclean
+
+# Compile the library
+wmake
+
+if [ $? -eq 0 ]; then
+    echo "=========================================="
+    echo "Compilation Successful!"
+    echo "Library created at: $FOAM_USER_LIBBIN/libfoamExtendOverset.so"
+    echo "=========================================="
+else
+    echo "=========================================="
+    echo "Compilation Failed!"
+    echo "=========================================="
+    exit 1
+fi

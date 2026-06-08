@@ -1,0 +1,7 @@
+foamExtendStencil/foamExtendStencil.C
+
+// Include your ported foam-extend source files here
+// oversetMesh/oversetMesh.C
+// oversetMesh/oversetMeshUtils.C
+
+LIB = $(FOAM_USER_LIBBIN)/libfoamExtendOverset

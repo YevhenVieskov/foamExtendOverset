@@ -1,0 +1,20 @@
+$WM_PROJECT_USER_DIR/src/foamExtendOverset
+
+foamExtendOverset
+|
+├── Make
+│   ├── files
+│   └── options
+│
+├── foamExtendStencil.H
+├── foamExtendStencil.C
+│
+├── oversetMesh/
+│   ├── oversetMesh.H
+│   ├── oversetMesh.C
+│   ├── fringe/
+│   ├── holeCutting/
+│   ├── interpolation/
+│   └── search/
+│
+└── utilities/

@@ -1,0 +1,7 @@
+all: foamExtendStencil
+
+foamExtendStencil:
+	cd src/overset/cellCellStencils/foamExtendStencil && wmake libso
+
+clean:
+	cd src/overset/cellCellStencils/foamExtendStencil && wmake clean

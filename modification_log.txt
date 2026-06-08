@@ -1,0 +1,582 @@
+
+of2506
+conda activate python310
+ls $WM_PROJECT_USER_DIR
+echo $WM_PROJECT_USER_DIR
+cd $WM_PROJECT_USER_DIR
+mkdir applications run src
+mc
+ls
+cd src
+ls
+cd oversetMesh
+ls
+wmake
+find . -name "*.C" -o -name "*.H" | xargs sed -i 's/"foamTime.H"/"Time.H"/g'
+wmake
+echo $LIB_SRC
+wmake
+(python310) yevhenv@yevhenv-MS-7E06:~/OpenFOAM/yevhenv-v2506/src/oversetMesh$ wmake
+    ln: ./lnInclude
+Making dependencies: regionWiseOversetAdjustPhi.C
+wmkdepend: could not open 'foamTime.H' for source file 'oversetAdjustPhi/regionWiseOversetAdjustPhi.C': No such file or directory
+wmkdepend: could not open 'optimisationSwitch.H' for source file 'oversetAdjustPhi/regionWiseOversetAdjustPhi.C': No such file or directory
+Making dependencies: globalOversetAdjustPhi.C
+wmkdepend: could not open 'tolerancesSwitch.H' for source file 'oversetAdjustPhi/globalOversetAdjustPhi.C': No such file or directory
+wmkdepend: could not open 'foamTime.H' for source file 'oversetAdjustPhi/globalOversetAdjustPhi.C': No such file or directory
+wmkdepend: could not open 'optimisationSwitch.H' for source file 'oversetAdjustPhi/globalOversetAdjustPhi.C': No such file or directory
+Making dependencies: oversetAdjustPhi.C
+wmkdepend: could not open 'foamTime.H' for source file 'oversetAdjustPhi/oversetAdjustPhi.C': No such file or directory
+wmkdepend: could not open 'optimisationSwitch.H' for source file 'oversetAdjustPhi/oversetAdjustPhi.C': No such file or directory
+Making dependencies: oversetFvsPatchFields.C
+wmkdepend: could not open 'crMatrix.H' for source file 'oversetFvsPatchField/oversetFvsPatchFields.C': No such file or directory
+Making dependencies: emptyOversetFvPatchFields.C
+Making dependencies: oversetFvPatchFields.C
+wmkdepend: could not open 'crMatrix.H' for source file 'oversetFvPatchField/oversetFvPatchFields.C': No such file or directory
+wmkdepend: could not open 'foamTime.H' for source file 'oversetFvPatchField/oversetFvPatchFields.C': No such file or directory
+wmkdepend: could not open 'optimisationSwitch.H' for source file 'oversetFvPatchField/oversetFvPatchFields.C': No such file or directory
+Making dependencies: oversetFvPatch.C
+wmkdepend: could not open 'crMatrix.H' for source file 'oversetFvPatch/oversetFvPatch.C': No such file or directory
+wmkdepend: could not open 'foamTime.H' for source file 'oversetFvPatch/oversetFvPatch.C': No such file or directory
+wmkdepend: could not open 'optimisationSwitch.H' for source file 'oversetFvPatch/oversetFvPatch.C': No such file or directory
+Making dependencies: oversetPointPatch.C
+Making dependencies: oversetPolyPatch.C
+wmkdepend: could not open 'foamTime.H' for source file 'oversetPolyPatch/oversetPolyPatch.C': No such file or directory
+Making dependencies: oversetAMGInterfaceField.C
+wmkdepend: could not open 'AMGInterfaceField.H' for source file 'oversetAMGInterfaceField/oversetAMGInterfaceField.C': No such file or directory
+wmkdepend: could not open 'AMGInterface.H' for source file 'oversetAMGInterfaceField/oversetAMGInterfaceField.C': No such file or directory
+wmkdepend: could not open 'crMatrix.H' for source file 'oversetAMGInterfaceField/oversetAMGInterfaceField.C': No such file or directory
+wmkdepend: could not open 'foamTime.H' for source file 'oversetAMGInterfaceField/oversetAMGInterfaceField.C': No such file or directory
+wmkdepend: could not open 'optimisationSwitch.H' for source file 'oversetAMGInterfaceField/oversetAMGInterfaceField.C': No such file or directory
+Making dependencies: oversetAMGInterface.C
+wmkdepend: could not open 'AMGInterface.H' for source file 'oversetAMGInterface/oversetAMGInterface.C': No such file or directory
+wmkdepend: could not open 'crMatrix.H' for source file 'oversetAMGInterface/oversetAMGInterface.C': No such file or directory
+wmkdepend: could not open 'foamTime.H' for source file 'oversetAMGInterface/oversetAMGInterface.C': No such file or directory
+wmkdepend: could not open 'optimisationSwitch.H' for source file 'oversetAMGInterface/oversetAMGInterface.C': No such file or directory
+Making dependencies: oversetLduInterfaceField.C
+Making dependencies: oversetLduInterface.C
+wmkdepend: could not open 'crMatrix.H' for source file 'oversetLduInterface/oversetLduInterface.C': No such file or directory
+Making dependencies: oversetMeshAddressing.C
+wmkdepend: could not open 'foamTime.H' for source file 'oversetMesh/oversetMeshAddressing.C': No such file or directory
+wmkdepend: could not open 'optimisationSwitch.H' for source file 'oversetMesh/oversetMeshAddressing.C': No such file or directory
+wmkdepend: could not open 'crMatrix.H' for source file 'oversetMesh/oversetMeshAddressing.C': No such file or directory
+Making dependencies: oversetMesh.C
+wmkdepend: could not open 'foamTime.H' for source file 'oversetMesh/oversetMesh.C': No such file or directory
+wmkdepend: could not open 'optimisationSwitch.H' for source file 'oversetMesh/oversetMesh.C': No such file or directory
+Making dependencies: averageValueInterpolation.C
+wmkdepend: could not open 'foamTime.H' for source file 'oversetInterpolation/averageValueInterpolation/averageValueInterpolation.C': No such file or directory
+wmkdepend: could not open 'optimisationSwitch.H' for source file 'oversetInterpolation/averageValueInterpolation/averageValueInterpolation.C': No such file or directory
+Making dependencies: inverseDistanceInterpolation.C
+wmkdepend: could not open 'foamTime.H' for source file 'oversetInterpolation/inverseDistanceInterpolation/inverseDistanceInterpolation.C': No such file or directory
+wmkdepend: could not open 'optimisationSwitch.H' for source file 'oversetInterpolation/inverseDistanceInterpolation/inverseDistanceInterpolation.C': No such file or directory
+Making dependencies: injectionInterpolation.C
+wmkdepend: could not open 'foamTime.H' for source file 'oversetInterpolation/injectionInterpolation/injectionInterpolation.C': No such file or directory
+wmkdepend: could not open 'optimisationSwitch.H' for source file 'oversetInterpolation/injectionInterpolation/injectionInterpolation.C': No such file or directory
+Making dependencies: newOversetInterpolation.C
+wmkdepend: could not open 'foamTime.H' for source file 'oversetInterpolation/oversetInterpolation/newOversetInterpolation.C': No such file or directory
+wmkdepend: could not open 'optimisationSwitch.H' for source file 'oversetInterpolation/oversetInterpolation/newOversetInterpolation.C': No such file or directory
+Making dependencies: oversetInterpolation.C
+wmkdepend: could not open 'foamTime.H' for source file 'oversetInterpolation/oversetInterpolation/oversetInterpolation.C': No such file or directory
+wmkdepend: could not open 'optimisationSwitch.H' for source file 'oversetInterpolation/oversetInterpolation/oversetInterpolation.C': No such file or directory
+Making dependencies: cellBoundingBoxDiagonal.C
+wmkdepend: could not open 'optimisationSwitch.H' for source file 'oversetFringe/overlapFringe/donorSuitability/cellBoundingBoxDiagonal/cellBoundingBoxDiagonal.C': No such file or directory
+Making dependencies: faceArea.C
+wmkdepend: could not open 'optimisationSwitch.H' for source file 'oversetFringe/overlapFringe/donorSuitability/faceArea/faceArea.C': No such file or directory
+Making dependencies: cellVolumes.C
+wmkdepend: could not open 'optimisationSwitch.H' for source file 'oversetFringe/overlapFringe/donorSuitability/cellVolumes/cellVolumes.C': No such file or directory
+Making dependencies: patchDistance.C
+wmkdepend: could not open 'optimisationSwitch.H' for source file 'oversetFringe/overlapFringe/donorSuitability/patchDistance/patchDistance.C': No such file or directory
+Making dependencies: noSuitability.C
+wmkdepend: could not open 'optimisationSwitch.H' for source file 'oversetFringe/overlapFringe/donorSuitability/noSuitability/noSuitability.C': No such file or directory
+Making dependencies: newDonorSuitability.C
+Making dependencies: donorSuitability.C
+Making dependencies: compositeFringe.C
+wmkdepend: could not open 'optimisationSwitch.H' for source file 'oversetFringe/compositeFringe/compositeFringe.C': No such file or directory
+Making dependencies: adaptiveOverlapFringe.C
+wmkdepend: could not open 'optimisationSwitch.H' for source file 'oversetFringe/overlapFringe/adaptiveOverlapFringe/adaptiveOverlapFringe.C': No such file or directory
+wmkdepend: could not open 'foamTime.H' for source file 'oversetFringe/overlapFringe/adaptiveOverlapFringe/adaptiveOverlapFringe.C': No such file or directory
+wmkdepend: could not open 'crMatrix.H' for source file 'oversetFringe/overlapFringe/adaptiveOverlapFringe/adaptiveOverlapFringe.C': No such file or directory
+Making dependencies: layeredOverlapFringe.C
+wmkdepend: could not open 'optimisationSwitch.H' for source file 'oversetFringe/overlapFringe/layeredOverlapFringe/layeredOverlapFringe.C': No such file or directory
+wmkdepend: could not open 'foamTime.H' for source file 'oversetFringe/overlapFringe/layeredOverlapFringe/layeredOverlapFringe.C': No such file or directory
+wmkdepend: could not open 'crMatrix.H' for source file 'oversetFringe/overlapFringe/layeredOverlapFringe/layeredOverlapFringe.C': No such file or directory
+Making dependencies: overlapFringe.C
+wmkdepend: could not open 'optimisationSwitch.H' for source file 'oversetFringe/overlapFringe/overlapFringe/overlapFringe.C': No such file or directory
+wmkdepend: could not open 'foamTime.H' for source file 'oversetFringe/overlapFringe/overlapFringe/overlapFringe.C': No such file or directory
+wmkdepend: could not open 'crMatrix.H' for source file 'oversetFringe/overlapFringe/overlapFringe/overlapFringe.C': No such file or directory
+Making dependencies: cuttingPatchFringe.C
+wmkdepend: could not open 'foamTime.H' for source file 'oversetFringe/cuttingPatchFringe/cuttingPatchFringe.C': No such file or directory
+wmkdepend: could not open 'optimisationSwitch.H' for source file 'oversetFringe/cuttingPatchFringe/cuttingPatchFringe.C': No such file or directory
+Making dependencies: donorBasedLayeredOverlapFringe.C
+wmkdepend: could not open 'foamTime.H' for source file 'oversetFringe/donorBasedLayeredOverlapFringe/donorBasedLayeredOverlapFringe.C': No such file or directory
+wmkdepend: could not open 'optimisationSwitch.H' for source file 'oversetFringe/donorBasedLayeredOverlapFringe/donorBasedLayeredOverlapFringe.C': No such file or directory
+Making dependencies: faceCellsFringe.C
+wmkdepend: could not open 'optimisationSwitch.H' for source file 'oversetFringe/faceCellsFringe/faceCellsFringe.C': No such file or directory
+Making dependencies: manualFringe.C
+wmkdepend: could not open 'optimisationSwitch.H' for source file 'oversetFringe/manualFringe/manualFringe.C': No such file or directory
+wmkdepend: could not open 'foamTime.H' for source file 'oversetFringe/manualFringe/manualFringe.C': No such file or directory
+Making dependencies: newOversetFringe.C
+Making dependencies: oversetFringe.C
+wmkdepend: could not open 'optimisationSwitch.H' for source file 'oversetFringe/oversetFringe/oversetFringe.C': No such file or directory
+Making dependencies: oversetRegion.C
+wmkdepend: could not open 'optimisationSwitch.H' for source file 'oversetRegion/oversetRegion.C': No such file or directory
+wmkdepend: could not open 'foamTime.H' for source file 'oversetRegion/oversetRegion.C': No such file or directory
+g++ -std=c++17 -m64 -pthread -DOPENFOAM=2506 -DWM_DP -DWM_LABEL_SIZE=32 -Wall -Wextra -Wold-style-cast -Wnon-virtual-dtor -Wno-unused-parameter -Wno-invalid-offsetof -Wno-attributes -Wno-unknown-pragmas -O3  -DNoRepository -ftemplate-depth-100  -I/home/yevhenv/OpenFOAM/OpenFOAM-v2506/src/finiteVolume/lnInclude -I/home/yevhenv/OpenFOAM/OpenFOAM-v2506/src/meshTools/lnInclude -I/home/yevhenv/OpenFOAM/OpenFOAM-v2506/src/surfMesh/lnInclude -I/home/yevhenv/OpenFOAM/OpenFOAM-v2506/src/sampling/lnInclude -iquote. -IlnInclude -I/home/yevhenv/OpenFOAM/OpenFOAM-v2506/src/OpenFOAM/lnInclude -I/home/yevhenv/OpenFOAM/OpenFOAM-v2506/src/OSspecific/POSIX/lnInclude   -fPIC -c oversetRegion/oversetRegion.C -o Make/linux64GccDPInt32Opt/oversetRegion/oversetRegion.o
+In file included from oversetRegion/oversetRegion.C:26:
+oversetRegion/oversetRegion.H:105:10: fatal error: optimisationSwitch.H: No such file or directory
+  105 | #include "optimisationSwitch.H"
+      |          ^~~~~~~~~~~~~~~~~~~~~~
+compilation terminated.
+make: *** [/home/yevhenv/OpenFOAM/OpenFOAM-v2506/wmake/rules/General/transform:42: Make/linux64GccDPInt32Opt/oversetRegion/oversetRegion.o] Error 1
+(python310) yevhenv@yevhenv-MS-7E06:~/OpenFOAM/yevhenv-v2506/src/oversetMesh$ wmake
+Make/files:34: error: invalid preprocessing directive #oversetAMGInterface
+   34 | # oversetAMGInterface/oversetAMGInterface.C
+      |
+Make/files:35: error: invalid preprocessing directive #oversetAMGInterfaceField
+   35 | # oversetAMGInterfaceField/oversetAMGInterfaceField.C
+      |
+Make/files:46: error: invalid preprocessing directive #oversetAdjustPhi
+   46 | #oversetAdjustPhi/oversetAdjustPhi.C
+      |
+Make/files:47: error: invalid preprocessing directive #oversetAdjustPhi
+   47 | #oversetAdjustPhi/globalOversetAdjustPhi.C
+      |
+Make/files:48: error: invalid preprocessing directive #oversetAdjustPhi
+   48 | #oversetAdjustPhi/regionWiseOversetAdjustPhi.C
+      |
+    ln: ./lnInclude
+g++ -std=c++17 -m64 -pthread -DOPENFOAM=2506 -DWM_DP -DWM_LABEL_SIZE=32 -Wall -Wextra -Wold-style-cast -Wnon-virtual-dtor -Wno-unused-parameter -Wno-invalid-offsetof -Wno-attributes -Wno-unknown-pragmas -O3  -DNoRepository -ftemplate-depth-100  -I/home/yevhenv/OpenFOAM/OpenFOAM-v2506/src/finiteVolume/lnInclude -I/home/yevhenv/OpenFOAM/OpenFOAM-v2506/src/meshTools/lnInclude -I/home/yevhenv/OpenFOAM/OpenFOAM-v2506/src/surfMesh/lnInclude -I/home/yevhenv/OpenFOAM/OpenFOAM-v2506/src/sampling/lnInclude -iquote. -IlnInclude -I/home/yevhenv/OpenFOAM/OpenFOAM-v2506/src/OpenFOAM/lnInclude -I/home/yevhenv/OpenFOAM/OpenFOAM-v2506/src/OSspecific/POSIX/lnInclude   -fPIC -c oversetRegion/oversetRegion.C -o Make/linux64GccDPInt32Opt/oversetRegion/oversetRegion.o
+In file included from oversetRegion/oversetRegion.C:26:
+oversetRegion/oversetRegion.H:105:10: fatal error: optimisationSwitch.H: No such file or directory
+  105 | #include "optimisationSwitch.H"
+      |          ^~~~~~~~~~~~~~~~~~~~~~
+compilation terminated.
+make: *** [/home/yevhenv/OpenFOAM/OpenFOAM-v2506/wmake/rules/General/transform:42: Make/linux64GccDPInt32Opt/oversetRegion/oversetRegion.o] Error 1
+(python310) yevhenv@yevhenv-MS-7E06:~/OpenFOAM/yevhenv-v2506/src/oversetMesh$ find . -name "*.C" -o -name "*.H" | xargs sed -i 's/"foamTime.H"/"Time.H"/g'
+(python310) yevhenv@yevhenv-MS-7E06:~/OpenFOAM/yevhenv-v2506/src/oversetMesh$ wmake
+Making dependencies: oversetFvsPatchFields.C
+wmkdepend: could not open 'crMatrix.H' for source file 'oversetFvsPatchField/oversetFvsPatchFields.C': No such file or directory
+Making dependencies: emptyOversetFvPatchFields.C
+Making dependencies: oversetFvPatchFields.C
+wmkdepend: could not open 'crMatrix.H' for source file 'oversetFvPatchField/oversetFvPatchFields.C': No such file or directory
+wmkdepend: could not open 'optimisationSwitch.H' for source file 'oversetFvPatchField/oversetFvPatchFields.C': No such file or directory
+Making dependencies: oversetFvPatch.C
+wmkdepend: could not open 'crMatrix.H' for source file 'oversetFvPatch/oversetFvPatch.C': No such file or directory
+wmkdepend: could not open 'optimisationSwitch.H' for source file 'oversetFvPatch/oversetFvPatch.C': No such file or directory
+Making dependencies: oversetPointPatch.C
+Making dependencies: oversetPolyPatch.C
+Making dependencies: oversetLduInterfaceField.C
+Making dependencies: oversetLduInterface.C
+wmkdepend: could not open 'crMatrix.H' for source file 'oversetLduInterface/oversetLduInterface.C': No such file or directory
+Making dependencies: oversetMeshAddressing.C
+wmkdepend: could not open 'optimisationSwitch.H' for source file 'oversetMesh/oversetMeshAddressing.C': No such file or directory
+wmkdepend: could not open 'crMatrix.H' for source file 'oversetMesh/oversetMeshAddressing.C': No such file or directory
+Making dependencies: oversetMesh.C
+wmkdepend: could not open 'optimisationSwitch.H' for source file 'oversetMesh/oversetMesh.C': No such file or directory
+Making dependencies: averageValueInterpolation.C
+wmkdepend: could not open 'optimisationSwitch.H' for source file 'oversetInterpolation/averageValueInterpolation/averageValueInterpolation.C': No such file or directory
+Making dependencies: inverseDistanceInterpolation.C
+wmkdepend: could not open 'optimisationSwitch.H' for source file 'oversetInterpolation/inverseDistanceInterpolation/inverseDistanceInterpolation.C': No such file or directory
+Making dependencies: injectionInterpolation.C
+wmkdepend: could not open 'optimisationSwitch.H' for source file 'oversetInterpolation/injectionInterpolation/injectionInterpolation.C': No such file or directory
+Making dependencies: newOversetInterpolation.C
+wmkdepend: could not open 'optimisationSwitch.H' for source file 'oversetInterpolation/oversetInterpolation/newOversetInterpolation.C': No such file or directory
+Making dependencies: oversetInterpolation.C
+wmkdepend: could not open 'optimisationSwitch.H' for source file 'oversetInterpolation/oversetInterpolation/oversetInterpolation.C': No such file or directory
+Making dependencies: cellBoundingBoxDiagonal.C
+wmkdepend: could not open 'optimisationSwitch.H' for source file 'oversetFringe/overlapFringe/donorSuitability/cellBoundingBoxDiagonal/cellBoundingBoxDiagonal.C': No such file or directory
+Making dependencies: faceArea.C
+wmkdepend: could not open 'optimisationSwitch.H' for source file 'oversetFringe/overlapFringe/donorSuitability/faceArea/faceArea.C': No such file or directory
+Making dependencies: cellVolumes.C
+wmkdepend: could not open 'optimisationSwitch.H' for source file 'oversetFringe/overlapFringe/donorSuitability/cellVolumes/cellVolumes.C': No such file or directory
+Making dependencies: patchDistance.C
+wmkdepend: could not open 'optimisationSwitch.H' for source file 'oversetFringe/overlapFringe/donorSuitability/patchDistance/patchDistance.C': No such file or directory
+Making dependencies: noSuitability.C
+wmkdepend: could not open 'optimisationSwitch.H' for source file 'oversetFringe/overlapFringe/donorSuitability/noSuitability/noSuitability.C': No such file or directory
+Making dependencies: newDonorSuitability.C
+Making dependencies: donorSuitability.C
+Making dependencies: compositeFringe.C
+wmkdepend: could not open 'optimisationSwitch.H' for source file 'oversetFringe/compositeFringe/compositeFringe.C': No such file or directory
+Making dependencies: adaptiveOverlapFringe.C
+wmkdepend: could not open 'optimisationSwitch.H' for source file 'oversetFringe/overlapFringe/adaptiveOverlapFringe/adaptiveOverlapFringe.C': No such file or directory
+wmkdepend: could not open 'crMatrix.H' for source file 'oversetFringe/overlapFringe/adaptiveOverlapFringe/adaptiveOverlapFringe.C': No such file or directory
+Making dependencies: layeredOverlapFringe.C
+wmkdepend: could not open 'optimisationSwitch.H' for source file 'oversetFringe/overlapFringe/layeredOverlapFringe/layeredOverlapFringe.C': No such file or directory
+wmkdepend: could not open 'crMatrix.H' for source file 'oversetFringe/overlapFringe/layeredOverlapFringe/layeredOverlapFringe.C': No such file or directory
+Making dependencies: overlapFringe.C
+wmkdepend: could not open 'optimisationSwitch.H' for source file 'oversetFringe/overlapFringe/overlapFringe/overlapFringe.C': No such file or directory
+wmkdepend: could not open 'crMatrix.H' for source file 'oversetFringe/overlapFringe/overlapFringe/overlapFringe.C': No such file or directory
+Making dependencies: cuttingPatchFringe.C
+wmkdepend: could not open 'optimisationSwitch.H' for source file 'oversetFringe/cuttingPatchFringe/cuttingPatchFringe.C': No such file or directory
+Making dependencies: donorBasedLayeredOverlapFringe.C
+wmkdepend: could not open 'optimisationSwitch.H' for source file 'oversetFringe/donorBasedLayeredOverlapFringe/donorBasedLayeredOverlapFringe.C': No such file or directory
+Making dependencies: faceCellsFringe.C
+wmkdepend: could not open 'optimisationSwitch.H' for source file 'oversetFringe/faceCellsFringe/faceCellsFringe.C': No such file or directory
+Making dependencies: manualFringe.C
+wmkdepend: could not open 'optimisationSwitch.H' for source file 'oversetFringe/manualFringe/manualFringe.C': No such file or directory
+Making dependencies: newOversetFringe.C
+Making dependencies: oversetFringe.C
+wmkdepend: could not open 'optimisationSwitch.H' for source file 'oversetFringe/oversetFringe/oversetFringe.C': No such file or directory
+Making dependencies: oversetRegion.C
+wmkdepend: could not open 'optimisationSwitch.H' for source file 'oversetRegion/oversetRegion.C': No such file or directory
+g++ -std=c++17 -m64 -pthread -DOPENFOAM=2506 -DWM_DP -DWM_LABEL_SIZE=32 -Wall -Wextra -Wold-style-cast -Wnon-virtual-dtor -Wno-unused-parameter -Wno-invalid-offsetof -Wno-attributes -Wno-unknown-pragmas -O3  -DNoRepository -ftemplate-depth-100  -I/home/yevhenv/OpenFOAM/OpenFOAM-v2506/src/finiteVolume/lnInclude -I/home/yevhenv/OpenFOAM/OpenFOAM-v2506/src/meshTools/lnInclude -I/home/yevhenv/OpenFOAM/OpenFOAM-v2506/src/surfMesh/lnInclude -I/home/yevhenv/OpenFOAM/OpenFOAM-v2506/src/sampling/lnInclude -iquote. -IlnInclude -I/home/yevhenv/OpenFOAM/OpenFOAM-v2506/src/OpenFOAM/lnInclude -I/home/yevhenv/OpenFOAM/OpenFOAM-v2506/src/OSspecific/POSIX/lnInclude   -fPIC -c oversetRegion/oversetRegion.C -o Make/linux64GccDPInt32Opt/oversetRegion/oversetRegion.o
+In file included from oversetRegion/oversetRegion.C:26:
+oversetRegion/oversetRegion.H:105:10: fatal error: optimisationSwitch.H: No such file or directory
+  105 | #include "optimisationSwitch.H"
+      |          ^~~~~~~~~~~~~~~~~~~~~~
+compilation terminated.
+make: *** [/home/yevhenv/OpenFOAM/OpenFOAM-v2506/wmake/rules/General/transform:42: Make/linux64GccDPInt32Opt/oversetRegion/oversetRegion.o] Error 1
+(python310) yevhenv@yevhenv-MS-7E06:~/OpenFOAM/yevhenv-v2506/src/oversetMesh$ ^C
+(python310) yevhenv@yevhenv-MS-7E06:~/OpenFOAM/yevhenv-v2506/src/oversetMesh$ wmake
+Make/files:1: error: invalid preprocessing directive #oversetRegion
+    1 | #oversetRegion/oversetRegion.C
+      |
+Make/files:3: error: invalid preprocessing directive #oversetFringe
+    3 | #oversetFringe/oversetFringe/oversetFringe.C
+      |
+Make/files:4: error: invalid preprocessing directive #oversetFringe
+    4 | #oversetFringe/oversetFringe/newOversetFringe.C
+      |
+Make/files:5: error: invalid preprocessing directive #oversetFringe
+    5 | #oversetFringe/manualFringe/manualFringe.C
+      |
+Make/files:6: error: invalid preprocessing directive #oversetFringe
+    6 | #oversetFringe/faceCellsFringe/faceCellsFringe.C
+      |
+Make/files:7: error: invalid preprocessing directive #oversetFringe
+    7 | #oversetFringe/donorBasedLayeredOverlapFringe/donorBasedLayeredOverlapFringe.C
+      |
+Make/files:8: error: invalid preprocessing directive #oversetFringe
+    8 | #oversetFringe/cuttingPatchFringe/cuttingPatchFringe.C
+      |
+Make/files:9: error: invalid preprocessing directive #oversetFringe
+    9 | #oversetFringe/overlapFringe/overlapFringe/overlapFringe.C
+      |
+Make/files:10: error: invalid preprocessing directive #oversetFringe
+   10 | #oversetFringe/overlapFringe/layeredOverlapFringe/layeredOverlapFringe.C
+      |
+Make/files:11: error: invalid preprocessing directive #oversetFringe
+   11 | #oversetFringe/overlapFringe/adaptiveOverlapFringe/adaptiveOverlapFringe.C
+      |
+Make/files:12: error: invalid preprocessing directive #oversetFringe
+   12 | #oversetFringe/compositeFringe/compositeFringe.C
+      |
+Make/files:14: error: invalid preprocessing directive #oversetFringe
+   14 | #oversetFringe/overlapFringe/donorSuitability/donorSuitability/donorSuitability.C
+      |
+Make/files:15: error: invalid preprocessing directive #oversetFringe
+   15 | #oversetFringe/overlapFringe/donorSuitability/donorSuitability/newDonorSuitability.C
+      |
+Make/files:16: error: invalid preprocessing directive #oversetFringe
+   16 | #oversetFringe/overlapFringe/donorSuitability/noSuitability/noSuitability.C
+      |
+Make/files:17: error: invalid preprocessing directive #oversetFringe
+   17 | #oversetFringe/overlapFringe/donorSuitability/patchDistance/patchDistance.C
+      |
+Make/files:18: error: invalid preprocessing directive #oversetFringe
+   18 | #oversetFringe/overlapFringe/donorSuitability/cellVolumes/cellVolumes.C
+      |
+Make/files:19: error: invalid preprocessing directive #oversetFringe
+   19 | #oversetFringe/overlapFringe/donorSuitability/faceArea/faceArea.C
+      |
+Make/files:20: error: invalid preprocessing directive #oversetFringe
+   20 | #oversetFringe/overlapFringe/donorSuitability/cellBoundingBoxDiagonal/cellBoundingBoxDiagonal.C
+      |
+Make/files:31: error: invalid preprocessing directive #oversetLduInterface
+   31 | #oversetLduInterface/oversetLduInterface.C
+      |
+Make/files:32: error: invalid preprocessing directive #oversetLduInterfaceField
+   32 | #oversetLduInterfaceField/oversetLduInterfaceField.C
+      |
+Make/files:34: error: invalid preprocessing directive #oversetAMGInterface
+   34 | #oversetAMGInterface/oversetAMGInterface.C
+      |
+Make/files:35: error: invalid preprocessing directive #oversetAMGInterfaceField
+   35 | #oversetAMGInterfaceField/oversetAMGInterfaceField.C
+      |
+Make/files:37: error: invalid preprocessing directive #oversetPolyPatch
+   37 | #oversetPolyPatch/oversetPolyPatch.C
+      |
+Make/files:38: error: invalid preprocessing directive #oversetPointPatch
+   38 | #oversetPointPatch/oversetPointPatch.C
+      |
+Make/files:40: error: invalid preprocessing directive #oversetFvPatch
+   40 | #oversetFvPatch/oversetFvPatch.C
+      |
+Make/files:42: error: invalid preprocessing directive #oversetFvPatchField
+   42 | #oversetFvPatchField/oversetFvPatchFields.C
+      |
+Make/files:43: error: invalid preprocessing directive #oversetFvPatchField
+   43 | #oversetFvPatchField/emptyOversetFvPatchField/emptyOversetFvPatchFields.C
+      |
+Make/files:44: error: invalid preprocessing directive #oversetFvsPatchField
+   44 | #oversetFvsPatchField/oversetFvsPatchFields.C
+      |
+Make/files:46: error: invalid preprocessing directive #oversetAdjustPhi
+   46 | #oversetAdjustPhi/oversetAdjustPhi.C
+      |
+Make/files:47: error: invalid preprocessing directive #oversetAdjustPhi
+   47 | #oversetAdjustPhi/globalOversetAdjustPhi.C
+      |
+Make/files:48: error: invalid preprocessing directive #oversetAdjustPhi
+   48 | #oversetAdjustPhi/regionWiseOversetAdjustPhi.C
+      |
+    ln: ./lnInclude
+g++ -std=c++17 -m64 -pthread -DOPENFOAM=2506 -DWM_DP -DWM_LABEL_SIZE=32 -Wall -Wextra -Wold-style-cast -Wnon-virtual-dtor -Wno-unused-parameter -Wno-invalid-offsetof -Wno-attributes -Wno-unknown-pragmas -O3  -DNoRepository -ftemplate-depth-100  -I/home/yevhenv/OpenFOAM/OpenFOAM-v2506/src/finiteVolume/lnInclude -I/home/yevhenv/OpenFOAM/OpenFOAM-v2506/src/meshTools/lnInclude -I/home/yevhenv/OpenFOAM/OpenFOAM-v2506/src/surfMesh/lnInclude -I/home/yevhenv/OpenFOAM/OpenFOAM-v2506/src/sampling/lnInclude -iquote. -IlnInclude -I/home/yevhenv/OpenFOAM/OpenFOAM-v2506/src/OpenFOAM/lnInclude -I/home/yevhenv/OpenFOAM/OpenFOAM-v2506/src/OSspecific/POSIX/lnInclude   -fPIC -c oversetInterpolation/oversetInterpolation/oversetInterpolation.C -o Make/linux64GccDPInt32Opt/oversetInterpolation/oversetInterpolation/oversetInterpolation.o
+In file included from lnInclude/oversetMesh.H:50,
+                 from oversetInterpolation/oversetInterpolation/oversetInterpolation.C:27:
+lnInclude/oversetRegion.H:105:10: fatal error: optimisationSwitch.H: No such file or directory
+  105 | #include "optimisationSwitch.H"
+      |          ^~~~~~~~~~~~~~~~~~~~~~
+compilation terminated.
+make: *** [/home/yevhenv/OpenFOAM/OpenFOAM-v2506/wmake/rules/General/transform:42: Make/linux64GccDPInt32Opt/oversetInterpolation/oversetInterpolation/oversetInterpolation.o] Error 1
+(python310) yevhenv@yevhenv-MS-7E06:~/OpenFOAM/yevhenv-v2506/src/oversetMesh$ wmake
+Make/files:1: error: invalid preprocessing directive #oversetRegion
+    1 | #oversetRegion/oversetRegion.C
+      |
+Make/files:3: error: invalid preprocessing directive #oversetFringe
+    3 | #oversetFringe/oversetFringe/oversetFringe.C
+      |
+Make/files:4: error: invalid preprocessing directive #oversetFringe
+    4 | #oversetFringe/oversetFringe/newOversetFringe.C
+      |
+Make/files:5: error: invalid preprocessing directive #oversetFringe
+    5 | #oversetFringe/manualFringe/manualFringe.C
+      |
+Make/files:6: error: invalid preprocessing directive #oversetFringe
+    6 | #oversetFringe/faceCellsFringe/faceCellsFringe.C
+      |
+Make/files:7: error: invalid preprocessing directive #oversetFringe
+    7 | #oversetFringe/donorBasedLayeredOverlapFringe/donorBasedLayeredOverlapFringe.C
+      |
+Make/files:8: error: invalid preprocessing directive #oversetFringe
+    8 | #oversetFringe/cuttingPatchFringe/cuttingPatchFringe.C
+      |
+Make/files:9: error: invalid preprocessing directive #oversetFringe
+    9 | #oversetFringe/overlapFringe/overlapFringe/overlapFringe.C
+      |
+Make/files:10: error: invalid preprocessing directive #oversetFringe
+   10 | #oversetFringe/overlapFringe/layeredOverlapFringe/layeredOverlapFringe.C
+      |
+Make/files:11: error: invalid preprocessing directive #oversetFringe
+   11 | #oversetFringe/overlapFringe/adaptiveOverlapFringe/adaptiveOverlapFringe.C
+      |
+Make/files:12: error: invalid preprocessing directive #oversetFringe
+   12 | #oversetFringe/compositeFringe/compositeFringe.C
+      |
+Make/files:14: error: invalid preprocessing directive #oversetFringe
+   14 | #oversetFringe/overlapFringe/donorSuitability/donorSuitability/donorSuitability.C
+      |
+Make/files:15: error: invalid preprocessing directive #oversetFringe
+   15 | #oversetFringe/overlapFringe/donorSuitability/donorSuitability/newDonorSuitability.C
+      |
+Make/files:16: error: invalid preprocessing directive #oversetFringe
+   16 | #oversetFringe/overlapFringe/donorSuitability/noSuitability/noSuitability.C
+      |
+Make/files:17: error: invalid preprocessing directive #oversetFringe
+   17 | #oversetFringe/overlapFringe/donorSuitability/patchDistance/patchDistance.C
+      |
+Make/files:18: error: invalid preprocessing directive #oversetFringe
+   18 | #oversetFringe/overlapFringe/donorSuitability/cellVolumes/cellVolumes.C
+      |
+Make/files:19: error: invalid preprocessing directive #oversetFringe
+   19 | #oversetFringe/overlapFringe/donorSuitability/faceArea/faceArea.C
+      |
+Make/files:20: error: invalid preprocessing directive #oversetFringe
+   20 | #oversetFringe/overlapFringe/donorSuitability/cellBoundingBoxDiagonal/cellBoundingBoxDiagonal.C
+      |
+Make/files:28: error: invalid preprocessing directive #oversetMesh
+   28 | #oversetMesh/oversetMesh.C
+      |
+Make/files:29: error: invalid preprocessing directive #oversetMesh
+   29 | #oversetMesh/oversetMeshAddressing.C
+      |
+Make/files:31: error: invalid preprocessing directive #oversetLduInterface
+   31 | #oversetLduInterface/oversetLduInterface.C
+      |
+Make/files:32: error: invalid preprocessing directive #oversetLduInterfaceField
+   32 | #oversetLduInterfaceField/oversetLduInterfaceField.C
+      |
+Make/files:34: error: invalid preprocessing directive #oversetAMGInterface
+   34 | #oversetAMGInterface/oversetAMGInterface.C
+      |
+Make/files:35: error: invalid preprocessing directive #oversetAMGInterfaceField
+   35 | #oversetAMGInterfaceField/oversetAMGInterfaceField.C
+      |
+Make/files:37: error: invalid preprocessing directive #oversetPolyPatch
+   37 | #oversetPolyPatch/oversetPolyPatch.C
+      |
+Make/files:38: error: invalid preprocessing directive #oversetPointPatch
+   38 | #oversetPointPatch/oversetPointPatch.C
+      |
+Make/files:40: error: invalid preprocessing directive #oversetFvPatch
+   40 | #oversetFvPatch/oversetFvPatch.C
+      |
+Make/files:42: error: invalid preprocessing directive #oversetFvPatchField
+   42 | #oversetFvPatchField/oversetFvPatchFields.C
+      |
+Make/files:43: error: invalid preprocessing directive #oversetFvPatchField
+   43 | #oversetFvPatchField/emptyOversetFvPatchField/emptyOversetFvPatchFields.C
+      |
+Make/files:44: error: invalid preprocessing directive #oversetFvsPatchField
+   44 | #oversetFvsPatchField/oversetFvsPatchFields.C
+      |
+Make/files:46: error: invalid preprocessing directive #oversetAdjustPhi
+   46 | #oversetAdjustPhi/oversetAdjustPhi.C
+      |
+Make/files:47: error: invalid preprocessing directive #oversetAdjustPhi
+   47 | #oversetAdjustPhi/globalOversetAdjustPhi.C
+      |
+Make/files:48: error: invalid preprocessing directive #oversetAdjustPhi
+   48 | #oversetAdjustPhi/regionWiseOversetAdjustPhi.C
+      |
+    ln: ./lnInclude
+g++ -std=c++17 -m64 -pthread -DOPENFOAM=2506 -DWM_DP -DWM_LABEL_SIZE=32 -Wall -Wextra -Wold-style-cast -Wnon-virtual-dtor -Wno-unused-parameter -Wno-invalid-offsetof -Wno-attributes -Wno-unknown-pragmas -O3  -DNoRepository -ftemplate-depth-100  -I/home/yevhenv/OpenFOAM/OpenFOAM-v2506/src/finiteVolume/lnInclude -I/home/yevhenv/OpenFOAM/OpenFOAM-v2506/src/meshTools/lnInclude -I/home/yevhenv/OpenFOAM/OpenFOAM-v2506/src/surfMesh/lnInclude -I/home/yevhenv/OpenFOAM/OpenFOAM-v2506/src/sampling/lnInclude -iquote. -IlnInclude -I/home/yevhenv/OpenFOAM/OpenFOAM-v2506/src/OpenFOAM/lnInclude -I/home/yevhenv/OpenFOAM/OpenFOAM-v2506/src/OSspecific/POSIX/lnInclude   -fPIC -c oversetInterpolation/oversetInterpolation/oversetInterpolation.C -o Make/linux64GccDPInt32Opt/oversetInterpolation/oversetInterpolation/oversetInterpolation.o
+In file included from lnInclude/oversetMesh.H:50,
+                 from oversetInterpolation/oversetInterpolation/oversetInterpolation.C:27:
+lnInclude/oversetRegion.H:105:10: fatal error: optimisationSwitch.H: No such file or directory
+  105 | #include "optimisationSwitch.H"
+      |          ^~~~~~~~~~~~~~~~~~~~~~
+compilation terminated.
+make: *** [/home/yevhenv/OpenFOAM/OpenFOAM-v2506/wmake/rules/General/transform:42: Make/linux64GccDPInt32Opt/oversetInterpolation/oversetInterpolation/oversetInterpolation.o] Error 1
+(python310) yevhenv@yevhenv-MS-7E06:~/OpenFOAM/yevhenv-v2506/src/oversetMesh$ echo $LIB_SRC
+
+(python310) yevhenv@yevhenv-MS-7E06:~/OpenFOAM/yevhenv-v2506/src/oversetMesh$ wmake
+g++ -std=c++17 -m64 -pthread -DOPENFOAM=2506 -DWM_DP -DWM_LABEL_SIZE=32 -Wall -Wextra -Wold-style-cast -Wnon-virtual-dtor -Wno-unused-parameter -Wno-invalid-offsetof -Wno-attributes -Wno-unknown-pragmas -O3  -DNoRepository -ftemplate-depth-100  -I/home/yevhenv/OpenFOAM/OpenFOAM-v2506/src/finiteVolume/lnInclude -I/home/yevhenv/OpenFOAM/OpenFOAM-v2506/src/meshTools/lnInclude -I/home/yevhenv/OpenFOAM/OpenFOAM-v2506/src/surfMesh/lnInclude -I/home/yevhenv/OpenFOAM/OpenFOAM-v2506/src/sampling/lnInclude -iquote. -IlnInclude -I/home/yevhenv/OpenFOAM/OpenFOAM-v2506/src/OpenFOAM/lnInclude -I/home/yevhenv/OpenFOAM/OpenFOAM-v2506/src/OSspecific/POSIX/lnInclude   -fPIC -c oversetInterpolation/oversetInterpolation/oversetInterpolation.C -o Make/linux64GccDPInt32Opt/oversetInterpolation/oversetInterpolation/oversetInterpolation.o
+In file included from lnInclude/oversetMesh.H:50,
+                 from oversetInterpolation/oversetInterpolation/oversetInterpolation.C:27:
+lnInclude/oversetRegion.H:105:10: fatal error: optimisationSwitch.H: No such file or directory
+  105 | #include "optimisationSwitch.H"
+      |          ^~~~~~~~~~~~~~~~~~~~~~
+compilation terminated.
+make: *** [/home/yevhenv/OpenFOAM/OpenFOAM-v2506/wmake/rules/General/transform:42: Make/linux64GccDPInt32Opt/oversetInterpolation/oversetInterpolation/oversetInterpolation.o] Error 1
+(python310) yevhenv@yevhenv-MS-7E06:~/OpenFOAM/yevhenv-v2506/src/oversetMesh$ wmake
+Making dependencies: inverseDistanceInterpolation.C
+Making dependencies: injectionInterpolation.C
+Making dependencies: newOversetInterpolation.C
+Making dependencies: oversetInterpolation.C
+g++ -std=c++17 -m64 -pthread -DOPENFOAM=2506 -DWM_DP -DWM_LABEL_SIZE=32 -Wall -Wextra -Wold-style-cast -Wnon-virtual-dtor -Wno-unused-parameter -Wno-invalid-offsetof -Wno-attributes -Wno-unknown-pragmas -O3  -DNoRepository -ftemplate-depth-100  -I/home/yevhenv/OpenFOAM/OpenFOAM-v2506/src/finiteVolume/lnInclude -I/home/yevhenv/OpenFOAM/OpenFOAM-v2506/src/meshTools/lnInclude -I/home/yevhenv/OpenFOAM/OpenFOAM-v2506/src/surfMesh/lnInclude -I/home/yevhenv/OpenFOAM/OpenFOAM-v2506/src/sampling/lnInclude -iquote. -IlnInclude -I/home/yevhenv/OpenFOAM/OpenFOAM-v2506/src/OpenFOAM/lnInclude -I/home/yevhenv/OpenFOAM/OpenFOAM-v2506/src/OSspecific/POSIX/lnInclude   -fPIC -c oversetInterpolation/oversetInterpolation/oversetInterpolation.C -o Make/linux64GccDPInt32Opt/oversetInterpolation/oversetInterpolation/oversetInterpolation.o
+In file included from oversetInterpolation/oversetInterpolation/oversetInterpolation.C:26:
+oversetInterpolation/oversetInterpolation/oversetInterpolation.H:75:22: error: ‘scalarFieldField’ was not declared in this scope; did you mean ‘scalarFieldField_H’?
+   75 |         typedef List<scalarFieldField> scalarFieldFieldList;
+      |                      ^~~~~~~~~~~~~~~~
+      |                      scalarFieldField_H
+oversetInterpolation/oversetInterpolation/oversetInterpolation.H:75:38: error: template argument 1 is invalid
+   75 |         typedef List<scalarFieldField> scalarFieldFieldList;
+      |                                      ^
+In file included from oversetInterpolation/oversetInterpolation/oversetInterpolation.C:27:
+lnInclude/oversetMesh.H:66:42: error: wrong number of template arguments (2, should be 3)
+   66 |     public MeshObject<fvMesh, oversetMesh>
+      |                                          ^
+In file included from lnInclude/oversetMesh.H:46:
+/home/yevhenv/OpenFOAM/OpenFOAM-v2506/src/OpenFOAM/lnInclude/MeshObject.H:142:7: note: provided for ‘template<class Mesh, template<class> class MeshObjectType, class Type> class Foam::MeshObject’
+  142 | class MeshObject
+      |       ^~~~~~~~~~
+lnInclude/oversetMesh.H: In static member function ‘static const Foam::oversetMesh& Foam::oversetMesh::New(const Foam::fvMesh&)’:
+lnInclude/oversetMesh.H:251:50: error: wrong number of template arguments (2, should be 3)
+  251 |             return MeshObject<fvMesh, oversetMesh>::New(mesh);
+      |                                                  ^
+/home/yevhenv/OpenFOAM/OpenFOAM-v2506/src/OpenFOAM/lnInclude/MeshObject.H:142:7: note: provided for ‘template<class Mesh, template<class> class MeshObjectType, class Type> class Foam::MeshObject’
+  142 | class MeshObject
+      |       ^~~~~~~~~~
+In file included from lnInclude/oversetMesh.H:449:
+lnInclude/oversetMeshInterpolate.C: In member function ‘void Foam::oversetMesh::acceptorMasterData(Foam::UList<T>&, const Foam::UList<T>&) const’:
+lnInclude/oversetMeshInterpolate.C:41:31: error: ‘const class Foam::oversetMesh’ has no member named ‘mesh’
+   41 |      || cellF.size() != this->mesh().nCells()
+      |                               ^~~~
+lnInclude/oversetMeshInterpolate.C:47:41: error: ‘const class Foam::oversetMesh’ has no member named ‘mesh’
+   47 |             << " mesh size = " << this->mesh().nCells()
+      |                                         ^~~~
+lnInclude/oversetMeshInterpolate.C: In member function ‘void Foam::oversetMesh::acceptorAllData(Foam::FieldField<Foam::Field, Type>&, const Foam::UList<T>&) const’:
+lnInclude/oversetMeshInterpolate.C:128:31: error: ‘const class Foam::oversetMesh’ has no member named ‘mesh’
+  128 |      || cellF.size() != this->mesh().nCells()
+      |                               ^~~~
+lnInclude/oversetMeshInterpolate.C:134:41: error: ‘const class Foam::oversetMesh’ has no member named ‘mesh’
+  134 |             << " mesh size = " << this->mesh().nCells()
+      |                                         ^~~~
+lnInclude/oversetMeshInterpolate.C: In member function ‘void Foam::oversetMesh::interpolate(Foam::UList<T>&, const Foam::UList<T>&, const Foam::word&) const’:
+lnInclude/oversetMeshInterpolate.C:241:31: error: ‘const class Foam::oversetMesh’ has no member named ‘mesh’
+  241 |      || cellF.size() != this->mesh().nCells()
+      |                               ^~~~
+lnInclude/oversetMeshInterpolate.C:247:41: error: ‘const class Foam::oversetMesh’ has no member named ‘mesh’
+  247 |             << " mesh size = " << this->mesh().nCells()
+      |                                         ^~~~
+lnInclude/oversetMeshInterpolate.C:287:15: error: ‘scalarFieldField’ does not name a type; did you mean ‘scalarFieldField_H’?
+  287 |         const scalarFieldField& regionWeights = weights[regionI];
+      |               ^~~~~~~~~~~~~~~~
+      |               scalarFieldField_H
+lnInclude/oversetMeshInterpolate.C:299:36: error: ‘regionWeights’ was not declared in this scope
+  299 |             const scalarField& w = regionWeights[regionAccI];
+      |                                    ^~~~~~~~~~~~~
+In file included from lnInclude/oversetMesh.H:450:
+lnInclude/oversetMeshFunctions.C: In member function ‘void Foam::oversetMesh::correctNonOrthoFluxes(Foam::fvMatrix<Type>&, const Foam::volVectorField&) const’:
+lnInclude/oversetMeshFunctions.C:46:9: error: there are no arguments to ‘mesh’ that depend on a template parameter, so a declaration of ‘mesh’ must be available [-fpermissive]
+   46 |        !mesh().orthogonal()
+      |         ^~~~
+lnInclude/oversetMeshFunctions.C:46:9: note: (if you use ‘-fpermissive’, G++ will accept your code, but allowing the use of an undeclared name is deprecated)
+make: *** [/home/yevhenv/OpenFOAM/OpenFOAM-v2506/wmake/rules/General/transform:42: Make/linux64GccDPInt32Opt/oversetInterpolation/oversetInterpolation/oversetInterpolation.o] Error 1
+(python310) yevhenv@yevhenv-MS-7E06:~/OpenFOAM/yevhenv-v2506/src/oversetMesh$ wmake
+Making dependencies: inverseDistanceInterpolation.C
+Making dependencies: injectionInterpolation.C
+Making dependencies: newOversetInterpolation.C
+Making dependencies: oversetInterpolation.C
+g++ -std=c++17 -m64 -pthread -DOPENFOAM=2506 -DWM_DP -DWM_LABEL_SIZE=32 -Wall -Wextra -Wold-style-cast -Wnon-virtual-dtor -Wno-unused-parameter -Wno-invalid-offsetof -Wno-attributes -Wno-unknown-pragmas -O3  -DNoRepository -ftemplate-depth-100  -I/home/yevhenv/OpenFOAM/OpenFOAM-v2506/src/finiteVolume/lnInclude -I/home/yevhenv/OpenFOAM/OpenFOAM-v2506/src/meshTools/lnInclude -I/home/yevhenv/OpenFOAM/OpenFOAM-v2506/src/surfMesh/lnInclude -I/home/yevhenv/OpenFOAM/OpenFOAM-v2506/src/sampling/lnInclude -iquote. -IlnInclude -I/home/yevhenv/OpenFOAM/OpenFOAM-v2506/src/OpenFOAM/lnInclude -I/home/yevhenv/OpenFOAM/OpenFOAM-v2506/src/OSspecific/POSIX/lnInclude   -fPIC -c oversetInterpolation/oversetInterpolation/oversetInterpolation.C -o Make/linux64GccDPInt32Opt/oversetInterpolation/oversetInterpolation/oversetInterpolation.o
+In file included from oversetInterpolation/oversetInterpolation/oversetInterpolation.C:27:
+lnInclude/oversetMesh.H:66:42: error: wrong number of template arguments (2, should be 3)
+   66 |     public MeshObject<fvMesh, oversetMesh>
+      |                                          ^
+In file included from lnInclude/oversetMesh.H:46:
+/home/yevhenv/OpenFOAM/OpenFOAM-v2506/src/OpenFOAM/lnInclude/MeshObject.H:142:7: note: provided for ‘template<class Mesh, template<class> class MeshObjectType, class Type> class Foam::MeshObject’
+  142 | class MeshObject
+      |       ^~~~~~~~~~
+lnInclude/oversetMesh.H: In static member function ‘static const Foam::oversetMesh& Foam::oversetMesh::New(const Foam::fvMesh&)’:
+lnInclude/oversetMesh.H:251:50: error: wrong number of template arguments (2, should be 3)
+  251 |             return MeshObject<fvMesh, oversetMesh>::New(mesh);
+      |                                                  ^
+/home/yevhenv/OpenFOAM/OpenFOAM-v2506/src/OpenFOAM/lnInclude/MeshObject.H:142:7: note: provided for ‘template<class Mesh, template<class> class MeshObjectType, class Type> class Foam::MeshObject’
+  142 | class MeshObject
+      |       ^~~~~~~~~~
+In file included from lnInclude/oversetMesh.H:449:
+lnInclude/oversetMeshInterpolate.C: In member function ‘void Foam::oversetMesh::acceptorMasterData(Foam::UList<T>&, const Foam::UList<T>&) const’:
+lnInclude/oversetMeshInterpolate.C:41:31: error: ‘const class Foam::oversetMesh’ has no member named ‘mesh’
+   41 |      || cellF.size() != this->mesh().nCells()
+      |                               ^~~~
+lnInclude/oversetMeshInterpolate.C:47:41: error: ‘const class Foam::oversetMesh’ has no member named ‘mesh’
+   47 |             << " mesh size = " << this->mesh().nCells()
+      |                                         ^~~~
+lnInclude/oversetMeshInterpolate.C: In member function ‘void Foam::oversetMesh::acceptorAllData(Foam::FieldField<Foam::Field, Type>&, const Foam::UList<T>&) const’:
+lnInclude/oversetMeshInterpolate.C:128:31: error: ‘const class Foam::oversetMesh’ has no member named ‘mesh’
+  128 |      || cellF.size() != this->mesh().nCells()
+      |                               ^~~~
+lnInclude/oversetMeshInterpolate.C:134:41: error: ‘const class Foam::oversetMesh’ has no member named ‘mesh’
+  134 |             << " mesh size = " << this->mesh().nCells()
+      |                                         ^~~~
+lnInclude/oversetMeshInterpolate.C: In member function ‘void Foam::oversetMesh::interpolate(Foam::UList<T>&, const Foam::UList<T>&, const Foam::word&) const’:
+lnInclude/oversetMeshInterpolate.C:241:31: error: ‘const class Foam::oversetMesh’ has no member named ‘mesh’
+  241 |      || cellF.size() != this->mesh().nCells()
+      |                               ^~~~
+lnInclude/oversetMeshInterpolate.C:247:41: error: ‘const class Foam::oversetMesh’ has no member named ‘mesh’
+  247 |             << " mesh size = " << this->mesh().nCells()
+      |                                         ^~~~
+In file included from lnInclude/oversetMesh.H:450:
+lnInclude/oversetMeshFunctions.C: In member function ‘void Foam::oversetMesh::correctNonOrthoFluxes(Foam::fvMatrix<Type>&, const Foam::volVectorField&) const’:
+lnInclude/oversetMeshFunctions.C:46:9: error: there are no arguments to ‘mesh’ that depend on a template parameter, so a declaration of ‘mesh’ must be available [-fpermissive]
+   46 |        !mesh().orthogonal()
+      |         ^~~~
+lnInclude/oversetMeshFunctions.C:46:9: note: (if you use ‘-fpermissive’, G++ will accept your code, but allowing the use of an undeclared name is deprecated)
+make: *** [/home/yevhenv/OpenFOAM/OpenFOAM-v2506/wmake/rules/General/transform:42: Make/linux64GccDPInt32Opt/oversetInterpolation/oversetInterpolation/oversetInterpolation.o] Error 1
+(python310) yevhenv@yevhenv-MS-7E06:~/OpenFOAM/yevhenv-v2506/src/oversetMesh$ history > modification_log.txt
+bash: modification_log.txt: No such file or directory
+(python310) yevhenv@yevhenv-MS-7E06:~/OpenFOAM/yevhenv-v2506/src/oversetMesh$ ls
+(python310) yevhenv@yevhenv-MS-7E06:~/OpenFOAM/yevhenv-v2506/src/oversetMesh$ cd ..
+(python310) yevhenv@yevhenv-MS-7E06:~/OpenFOAM/yevhenv-v2506/src$ ls
+foamExtendOverset
+(python310) yevhenv@yevhenv-MS-7E06:~/OpenFOAM/yevhenv-v2506/src$ cd foamExtendOverset
+(python310) yevhenv@yevhenv-MS-7E06:~/OpenFOAM/yevhenv-v2506/src/foamExtendOverset$ ls
+ai  foamExtendStencil.C  foamExtendStencil.H  Make  modification_log.txt  oversetMesh
+(python310) yevhenv@yevhenv-MS-7E06:~/OpenFOAM/yevhenv-v2506/src/foamExtendOverset$ history > modification_log.txt
+(python310) yevhenv@yevhenv-MS-7E06:~/OpenFOAM/yevhenv-v2506/src/foamExtendOverset$
+
+
+
+

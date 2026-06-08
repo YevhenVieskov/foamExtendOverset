@@ -1,0 +1,21 @@
+# Compiled objects
+Make/linux*
+Make/*/linux*
+*.o
+*.dep
+*.so
+*.a
+
+# Dependencies and log files
+*.d
+*.log
+*.orig
+*.rej
+
+# OpenFOAM wmake leftovers
+lnInclude/
+*/lnInclude/
+
+# Editor backups
+*~
+*.swp

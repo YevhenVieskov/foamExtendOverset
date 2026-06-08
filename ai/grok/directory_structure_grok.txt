@@ -1,0 +1,13 @@
+ported_overset/
+├── src/
+│   └── overset/
+│       └── cellCellStencils/
+│           └── foamExtendStencil/
+│               ├── foamExtendStencil.H
+│               ├── foamExtendStencil.C
+│               ├── Make/
+│               │   ├── files
+│               │   └── options
+│               └── ...
+├── Makefile
+└── build_overset.sh

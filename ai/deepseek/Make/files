@@ -1,0 +1,7 @@
+oversetMesh/oversetMesh.C
+oversetMesh/oversetRegion.C
+oversetMesh/oversetFringe.C
+# ... add all ported .C files
+cellCellStencil/foamExtendStencil.C
+
+LIB = $(FOAM_USER_LIBBIN)/libfoamExtendOverset

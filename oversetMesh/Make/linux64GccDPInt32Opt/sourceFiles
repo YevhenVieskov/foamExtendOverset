@@ -1,0 +1,8 @@
+SOURCE = \
+oversetInterpolation/oversetInterpolation/oversetInterpolation.C \
+oversetInterpolation/oversetInterpolation/newOversetInterpolation.C \
+oversetInterpolation/injectionInterpolation/injectionInterpolation.C \
+oversetInterpolation/inverseDistanceInterpolation/inverseDistanceInterpolation.C #!!!!! \
+oversetInterpolation/averageValueInterpolation/averageValueInterpolation.C \
+
+# sources

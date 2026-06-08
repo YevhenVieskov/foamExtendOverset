@@ -1,0 +1,11 @@
+foamExtendOverset/
+├── Make/
+│   ├── files
+│   └── options
+├── foamExtendStencil/
+│   ├── foamExtendStencil.H
+│   └── foamExtendStencil.C
+├── oversetMesh/               <-- (Place your ported foam-extend 5.0 OGA source files here)
+│   ├── oversetMesh.H
+│   └── oversetMesh.C
+└── Allwmake

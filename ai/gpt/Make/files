@@ -1,0 +1,8 @@
+foamExtendStencil.C
+
+oversetMesh/oversetMesh.C
+oversetMesh/createStencil.C
+oversetMesh/markDonors.C
+oversetMesh/overlaps.C
+
+LIB = $(FOAM_USER_LIBBIN)/libfoamExtendOverset
