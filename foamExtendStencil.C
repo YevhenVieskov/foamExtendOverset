@@ -1,120 +1,47 @@
-#include "foamExtendStencil.H"
+*---------------------------------------------------------------------------*\
+  =========                 |
+  \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox
+   \\    /   O peration     |
+    \\  /    A nd           | www.openfoam.com
+     \\/     M anipulation  |
+-------------------------------------------------------------------------------
+    Copyright (C) 2017-2023 OpenCFD Ltd.
+-------------------------------------------------------------------------------
+License
+    This file is part of OpenFOAM.
+
+    OpenFOAM is free software: you can redistribute it and/or modify i
+    under the terms of the GNU General Public License as published by
+    the Free Software Foundation, either version 3 of the License, or
+    (at your option) any later version.
+
+    OpenFOAM is distributed in the hope that it will be useful, but WITHOUT
+    ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or
+    FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License
+    for more details.
+
+    You should have received a copy of the GNU General Public License
+    along with OpenFOAM.  If not, see <http://www.gnu.org/licenses/>.
+
+\*---------------------------------------------------------------------------*/
+
+#include "cellCellStencil.H"
 #include "addToRunTimeSelectionTable.H"
+#include "volFields.H"
+#include "syncTools.H"
+#include "globalIndex.H"
+#include "oversetFvPatchFields.H"
+#include "foamExtendStencil.H"
+
+// * * * * * * * * * * * * * * Static Data Members * * * * * * * * * * * * * //
 
 namespace Foam
 {
+    defineTypeNameAndDebug(cellCellStencil, 0);
+    defineRunTimeSelectionTable(cellCellStencil, mesh);
+} 
 
-defineTypeNameAndDebug
-(
-    foamExtendStencil,
-    0
-);
 
-addToRunTimeSelectionTable
-(
-    cellCellStencil,
-    foamExtendStencil,
-    fvMesh
-);
 
-}
 
-/*
 
-This allows:
-
-oversetInterpolation
-{
-    method foamExtend;
-}
-
-inside:
-
-system/fvSchemes
-
-6. Parallel Fix from the Paper
-
-The 2022 paper discovered a bug:
-
-foam-extend did not collect all donor cells across processors.
-
-They solved it by:
-
-globalCellCells()
-
-from OpenFOAM.
-
-Implementation:
-
-labelList donorCells =
-    oversetPtr_->mainDonors(celli);
-
-labelHashSet extendedDonors;
-
-forAll(donorCells,i)
-{
-    const label donor = donorCells[i];
-
-    const labelList& nbrs =
-        globalCellCells()[donor];
-
-    forAll(nbrs,j)
-    {
-        extendedDonors.insert(nbrs[j]);
-    }
-}
-
-This is one of the most important modifications.
-
-7. update()
-
-OpenFOAM calls:
-
-dynamicOversetFvMesh::update()
-
-every time step.
-
-Therefore:
-
-bool foamExtendStencil::update()
-{
-    oversetPtr_->update();
-
-    donorCells_ =
-        oversetPtr_->cellStencil();
-
-    weights_ =
-        oversetPtr_->weights();
-
-    return true;
-}
-8. Support oversetFrequency
-
-The paper added:
-
-oversetFrequency
-
-to avoid rebuilding connectivity every timestep.
-
-Dictionary:
-
-overset
-{
-    method foamExtend;
-
-    oversetFrequency 10;
-}
-
-Implementation:
-
-if
-(
-    mesh_.time().timeIndex()
-    % oversetFrequency_
-    == 0
-)
-{
-    oversetPtr_->update();
-}
-
-*/
